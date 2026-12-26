@@ -1,0 +1,6 @@
+operation,gpu_ms_per_clip_batch1,gpu_ms_per_clip_batch32,per_clip_ratio_b32_vs_b1
+convolution (cudnn),10.184,7.696,0.76
+add_ (residual additions),3.977,3.76,0.95
+batch norm (cudnn),1.247,1.278,1.03
+elu activation,1.266,1.236,0.98
+max pool 2d,1.232,0.949,0.77

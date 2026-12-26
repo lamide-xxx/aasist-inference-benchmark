@@ -1,0 +1,20 @@
+{
+  "model": "clovaai/aasist",
+  "commit": "a04c9863f63d44471dde8a6abcb3b082b07cd1d1",
+  "checkpoint_sha256": "51d2d9cf0738172f61e2a384ec50a54a55363240f67c971ed55a92435bc1a1c0",
+  "parameters": 297866,
+  "torch": "2.14.1+cu130",
+  "python": "3.13.16",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "cpu_threads": 2,
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "dtype": "float32",
+  "samples_per_input": 64600,
+  "seed": 2026,
+  "warmups": 3,
+  "gpu_repeats": 20,
+  "cpu_repeats": 10,
+  "price_usd_per_hour": 0.526,
+  "price_source": "AWS EC2 g4dn.xlarge on-demand, us-east-1 (1x T4), USD 0.526/hr"
+}
